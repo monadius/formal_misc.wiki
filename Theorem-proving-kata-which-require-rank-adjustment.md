@@ -6,13 +6,13 @@
 | [Program Verification #2 - Fibonacci Numbers                   ](https://www.codewars.com/kata/5c8b3e55b9d1190016bd3cca) | `3 kyu`      | `6 kyu`        | `6 kyu`   |
 | [Program Verification #4 - Exponentiation by Squaring          ](https://www.codewars.com/kata/5c8b4799133e6c0009c7b096) | `2 kyu`      | `4 kyu`        | `4 kyu`   |
 | [This square is perfect                                        ](https://www.codewars.com/kata/5c8dda57b0a26000015f1a7a) | `6 kyu`      | `7 kyu`        | `7 kyu`   |
-| [A + A = B + B so A = B? Prove it!                             ](https://www.codewars.com/kata/5c8531a820089d04385a7faa) | ` kyu`      | `8 kyu`        | ` kyu`   |
-| [Google Interview                                              ](https://www.codewars.com/kata/5c85201e20f73f08df4216b1) | ` kyu`      | `8 kyu`        | ` kyu`   |
-| [Magic is Commutative                                          ](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3) | ` kyu`      | `7 kyu`        | ` kyu`   |
-| [DNE equivalent to PEM? Prove it!                              ](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf) | ` kyu`      | `7 kyu`        | ` kyu`   |
-| [Transitivity                                                  ](https://www.codewars.com/kata/5cbb64270840280001bb730b) | ` kyu`      | `7 kyu`        | ` kyu`   |
-| [Introduction to bijection, cardinality and infinite sets      ](https://www.codewars.com/kata/5ca3fcc8f7fb0800201ba88f) | ` kyu`      | `5 kyu`        | ` kyu`   |
-| [Simplifying conditional statements                            ](https://www.codewars.com/kata/5cdae5caf00ea9000e98dc27) | ` kyu`      | `6 kyu`        | ` kyu`   |
+| [A + A = B + B so A = B? Prove it!                             ](https://www.codewars.com/kata/5c8531a820089d04385a7faa) | `2 kyu`      | `8 kyu`        | `7 kyu`   |
+| [Google Interview                                              ](https://www.codewars.com/kata/5c85201e20f73f08df4216b1) | `4 kyu`      | `8 kyu`        | `8 kyu`   |
+| [Magic is Commutative                                          ](https://www.codewars.com/kata/5c8f5d3a542ce10001c284c3) | `5 kyu`      | `7 kyu`        | `5 kyu`   |
+| [DNE equivalent to PEM? Prove it!                              ](https://www.codewars.com/kata/5c36e827348b3e15a56edcbf) | `2 kyu`      | `7 kyu`        | `6 kyu`   |
+| [Transitivity                                                  ](https://www.codewars.com/kata/5cbb64270840280001bb730b) | `5 kyu`      | `7 kyu`        | `6 kyu`   |
+| [Introduction to bijection, cardinality and infinite sets      ](https://www.codewars.com/kata/5ca3fcc8f7fb0800201ba88f) | `2 kyu`      | `5 kyu`        | `4 kyu`   |
+| [Simplifying conditional statements                            ](https://www.codewars.com/kata/5cdae5caf00ea9000e98dc27) | `5 kyu`      | `6 kyu`        | `6 kyu`   |
 | [Simplifying conditional statements, again                     ](https://www.codewars.com/kata/5cdbe45dc50527001d55af5f) | ` kyu`      | `5 kyu`        | ` kyu`   |
 | [Yet another introduction to bisimulation, Chicken's style     ](https://www.codewars.com/kata/5cbd5a3d9f1a4e0018503301) | ` kyu`      | `6 kyu`        | ` kyu`   |
 | [Finding the maximal program                                   ](https://www.codewars.com/kata/5cdcdefdf00ea9001ca2e8fa) | ` kyu`      | `5 kyu`        | ` kyu`   |
